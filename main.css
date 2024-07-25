@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+    font-size: 25px;
+    color: #7d7d7dad;
+}
+
+body {
+    background-color: #c56336;
+}
+
+section.calc>div.calc_ta {
+    width: 98.5%;
+    height: 35vh;
+    border: solid 0 0 0 2px white;
+    display: flex;
+    flex-flow: column-reverse;
+    
+}
+section.calc>div.calc_ta>div.number{
+    width: 100%;
+    background-color: #000000;
+    border: 0;
+    font-size: 40px;
+
+}
+
+
+section.calc {
+    background-color: #000000;
+    border-radius: 15px;
+    width: 290px;
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-start;
+    height: 96vh;
+    padding: 10px 5px;
+    box-sizing: border-box;
+    /* position: relative;
+    left: calc(50% - 290px /2); */
+    margin: 10px auto;
+}
+
+section.calc>div.over {
+    overflow: hidden;
+    width: 290px;
+    height: auto;
+}
+
+
+section.calc>div.over>div.info {
+    display: flex;
+    justify-content: center;
+    flex-flow: row;
+    flex-wrap: wrap;
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 290px;
+    transition: all ease 300ms;
+}
+
+
+
+section.calc>div.over>div.info>div.ea {
+    display: none;
+}
+
+
+section.calc>div.over>div.info>div {
+    cursor: pointer;
+    width: 53px;
+    height: 53px;
+    /* border: 2px solid black; */
+    text-align: center;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+
+}
+
+
+div.del>h1>img {
+    width: 40px;
+    height: 40px;
+    padding: 0 5px;
+    padding-top: 9px;
+}
+
+div.tagh>h1>img {
+    width: 28px;
+    height: 28px;
+    padding: 0 12.5px;
+    padding-top: 14;
+}
+
+div.menha>h1>img {
+    width: 28px;
+    height: 28px;
+    padding: 0 12.5px;
+    padding-top: 15px;
+}
+
+div.pi>h1>img {
+
+    width: 20px;
+    height: 20px;
+    padding: 0 12.5px;
+    padding-top: 15px;
+}
+
+div.jam>h1>img {
+
+    width: 28px;
+    height: 28px;
+    padding: 0 12.5px;
+    padding-top: 14px;
+}
+
+div.icon {
+    cursor: pointer;
+    width: 53px;
+    height: 53px;
+    z-index: 2;
+    position: fixed;
+    left: calc(50% - 125px);
+    bottom: 35px;
+}
+
+div.icon>h1>img {
+    width: 60%;
+    height: 60%;
+    padding-top: 20px;
+}
+
+div.icon_b {
+    cursor: pointer;
+    width: 53px;
+    height: 53px;
+    position: fixed;
+    left: calc(50% - 125px);
+    z-index: 1;
+    bottom: 35px;
+    display: none;
+}
+
+div.icon_b>h1>img {
+    width: 60%;
+    height: 60%;
+    padding-top: 20px;
+}
